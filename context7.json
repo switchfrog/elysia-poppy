@@ -1,0 +1,6 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "elysia-poppy",
+  "description": "Publish Personal Agent Protocol discovery and OAuth protected resource metadata with Elysia on Bun.",
+  "excludeFolders": ["tests", "scripts", "consumer", ".github", "dist"]
+}

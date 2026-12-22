@@ -1,0 +1,62 @@
+{
+  "name": "elysia-poppy",
+  "version": "0.1.0",
+  "description": "Poppy discovery and OAuth protected resource metadata for Elysia",
+  "keywords": [
+    "elysia",
+    "bun",
+    "poppy",
+    "personal-agent-protocol",
+    "oauth",
+    "well-known"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/switchfrog/elysia-poppy.git"
+  },
+  "homepage": "https://github.com/switchfrog/elysia-poppy#readme",
+  "bugs": "https://github.com/switchfrog/elysia-poppy/issues",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/cjs/index.js",
+  "types": "./dist/cjs/index.d.ts",
+  "exports": {
+    ".": {
+      "require": {
+        "types": "./dist/cjs/index.d.ts",
+        "default": "./dist/cjs/index.js"
+      },
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "node scripts/build.ts",
+    "prepack": "npm run build",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test ./tests",
+    "test:node": "node --test tests/options.spec.ts tests/conformance.spec.ts",
+    "conformance": "bun scripts/conformance.ts"
+  },
+  "peerDependencies": {
+    "elysia": "^1.4.16"
+  },
+  "devDependencies": {
+    "@elysiajs/cors": "1.4.3",
+    "@elysiajs/swagger": "1.3.1",
+    "@types/bun": "1.5.0",
+    "elysia": "1.4.34",
+    "typescript": "5.9.3"
+  }
+}
