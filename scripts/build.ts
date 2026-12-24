@@ -4,7 +4,9 @@ import { createRequire } from "node:module";
 
 const tsc = createRequire(import.meta.url).resolve("typescript/bin/tsc");
 function compile(...args: string[]) {
-  execFileSync(process.execPath, [tsc, "-p", "tsconfig.build.json", ...args], { stdio: "inherit" });
+  execFileSync(process.execPath, [tsc, "-p", "build.tsconfig.json", ...args], {
+    stdio: "inherit",
+  });
 }
 
 rmSync("dist", { recursive: true, force: true });

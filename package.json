@@ -1,14 +1,18 @@
 {
   "name": "elysia-poppy",
   "version": "0.1.0",
-  "description": "Poppy discovery and OAuth protected resource metadata for Elysia",
+  "description": "Elysia plugin for Personal Agent Protocol (Poppy 1.0) discovery at /.well-known/poppy.json and RFC 9728 OAuth metadata on Bun.",
   "keywords": [
     "elysia",
     "bun",
     "poppy",
     "personal-agent-protocol",
     "oauth",
-    "well-known"
+    "well-known",
+    "poppy.json",
+    "agent-discovery",
+    "rfc9728",
+    "oauth-protected-resource"
   ],
   "license": "MIT",
   "repository": {
@@ -58,5 +62,8 @@
     "@types/bun": "1.5.0",
     "elysia": "1.4.34",
     "typescript": "5.9.3"
+  },
+  "dependencies": {
+    "poppy-core": "^0.1.0"
   }
 }

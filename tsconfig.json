@@ -6,7 +6,11 @@
     "types": ["bun"],
     "strict": true,
     "exactOptionalPropertyTypes": true,
-    "skipLibCheck": true
+    "skipLibCheck": true,
+    "allowImportingTsExtensions": true,
+    "paths": {
+      "poppy-core": ["../../packages/poppy-core/src/index.ts"]
+    }
   },
   "include": ["src", "tests", "scripts"]
 }

@@ -1,6 +1,6 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
   "projectTitle": "elysia-poppy",
-  "description": "Publish Personal Agent Protocol discovery and OAuth protected resource metadata with Elysia on Bun.",
+  "description": "Elysia plugin for Personal Agent Protocol (Poppy 1.0) discovery at /.well-known/poppy.json and RFC 9728 OAuth metadata on Bun.",
   "excludeFolders": ["tests", "scripts", "consumer", ".github", "dist"]
 }

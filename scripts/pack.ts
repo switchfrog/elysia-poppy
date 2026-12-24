@@ -8,6 +8,7 @@ const archive = resolve(
   execFileSync("npm", ["pack", "--ignore-scripts", "--silent"], { encoding: "utf8" }).trim(),
 );
 const cwd = mkdtempSync(join(tmpdir(), "elysia-poppy-consumer-"));
+const core = process.argv[2];
 try {
   const run = (cmd: string, ...args: string[]) =>
     execFileSync(cmd, args, { cwd, stdio: "inherit" });
@@ -21,6 +22,7 @@ try {
     "elysia@1.4.34",
     "@types/bun@1.5.0",
     archive,
+    ...(core ? [resolve(core)] : []),
   );
   run(
     process.execPath,
